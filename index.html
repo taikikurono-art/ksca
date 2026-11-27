@@ -459,6 +459,29 @@ section{padding:84px 0;}
 .same-day{margin-top:22px;background:#fff;border:1px solid var(--paper-3);border-radius:14px;padding:18px 22px;font-size:.9rem;color:var(--ink-soft);text-align:center;}
 .same-day b{color:var(--forest);}
 
+/* ---------- 2027 power up ---------- */
+.power{background:var(--paper);}
+.power-tag{display:inline-block;background:var(--cta);color:#fff;font-weight:900;font-size:.8rem;letter-spacing:.12em;padding:6px 16px;border-radius:999px;margin-bottom:14px;}
+.power-path{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px;margin:0 0 26px;font-weight:700;font-size:.9rem;color:var(--ink-soft);}
+.power-path span{padding:6px 16px;border-radius:999px;background:#fff;border:2px solid var(--c);color:var(--c);}
+.four{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;}
+.pw{background:#fff;border:1px solid var(--paper-3);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;}
+.pw-top{padding:22px 22px 14px;background:var(--bg);}
+.pw-badge{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.12em;padding:5px 12px;border-radius:999px;color:#fff;background:var(--c);}
+.pw h3{margin:10px 0 0;font-size:1.7rem;font-weight:900;letter-spacing:.04em;line-height:1.3;}
+.pw .en{font-size:.68rem;letter-spacing:.24em;font-weight:700;color:var(--c);}
+.pw .age{margin-top:6px;font-size:.86rem;font-weight:700;color:var(--ink-soft);}
+.pw-body{padding:16px 22px 22px;display:flex;flex-direction:column;gap:10px;flex-grow:1;}
+.pw-catch{margin:0;font-weight:900;font-size:1rem;color:var(--forest);}
+.pw-body p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+.pw-note{margin-top:auto;background:var(--paper);border:1px dashed var(--paper-3);border-radius:12px;padding:9px 12px;font-size:.82rem;color:var(--ink-soft);}
+.power-list{margin:24px auto 0;max-width:760px;background:#fff;border:1px solid var(--paper-3);border-radius:14px;padding:18px 24px;font-size:.92rem;color:var(--ink-soft);}
+.power-list ul{margin:0;padding-left:1.2em;}
+.power-list li{margin:4px 0;}
+.power-now{margin:16px 0 0;text-align:center;font-size:.86rem;color:var(--ink-soft);}
+@media(max-width:1000px){.four{grid-template-columns:1fr 1fr;}}
+@media(max-width:560px){.four{grid-template-columns:1fr;}}
+
 /* ---------- timeline ---------- */
 .tl{position:relative;max-width:820px;margin:0 auto;padding-left:64px;}
 .tl::before{
@@ -968,6 +991,83 @@ footer a:hover{text-decoration:underline;}
       <video src="camp-film.mp4" poster="poster-camp.jpg" autoplay muted loop playsinline preload="metadata" aria-label="クスカキャンプの様子（テント設営から夜のランタンまで）"></video>
     </div>
     <p class="film-cap">※ 実際のクスカキャンプの様子です（音声なし・約20秒でくり返し再生されます）。</p>
+  </div>
+</section>
+
+<!-- ===== 2027 POWER UP ===== -->
+<section id="power2027" class="power">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="power-tag">2027年4月から</span>
+      <span class="sec-en">SEED · HOP · WING · SOAR</span>
+      <h2>2027年度、クスカがパワーアップします</h2>
+      <p>学年ごとの4つのクラスに分かれて活動します。学年が上がるごとに、できることが少しずつ広がっていきます。</p>
+    </div>
+    <div class="power-path" aria-hidden="true">
+      <span style="--c:#8a6414">たね</span>→
+      <span style="--c:#2f6648">跳ねる</span>→
+      <span style="--c:#23666c">羽ばたく</span>→
+      <span style="--c:#3f5d77">空高く舞う</span>
+    </div>
+    <div class="four">
+      <div class="pw" style="--c:#8a6414;--bg:#f6ecd2">
+        <div class="pw-top">
+          <span class="pw-badge">クスカのたね</span>
+          <h3>シード</h3>
+          <div class="en">SEED</div>
+          <div class="age">年中・年長</div>
+        </div>
+        <div class="pw-body">
+          <p class="pw-catch">まずは、いっしょに遊ぼう。</p>
+          <p>野あそびをたっぷり楽しむ、クスカのはじまりのクラスです。先生がそばについて、子どものペースに合わせて過ごします。</p>
+          <div class="pw-note">年少のお子さまは、9月からご参加いただけます。</div>
+        </div>
+      </div>
+      <div class="pw" style="--c:#3d7c58;--bg:#e3efe6">
+        <div class="pw-top">
+          <span class="pw-badge">跳ねる</span>
+          <h3>ホップ</h3>
+          <div class="en">HOP</div>
+          <div class="age">小学1・2年生</div>
+        </div>
+        <div class="pw-body">
+          <p class="pw-catch">遊びながら、少しずつ挑戦。</p>
+          <p>思いきり遊ぶ時間はそのままに、火おこしや野外での料理にも、少しずつ挑戦していきます。</p>
+        </div>
+      </div>
+      <div class="pw" style="--c:#2b757c;--bg:#dfeeee">
+        <div class="pw-top">
+          <span class="pw-badge">羽ばたく</span>
+          <h3>ウィング</h3>
+          <div class="en">WING</div>
+          <div class="age">小学3・4年生</div>
+        </div>
+        <div class="pw-body">
+          <p class="pw-catch">「楽しい」の、一歩先へ。</p>
+          <p>道具を正しく、安全に使えるようになるクラスです。自然の知恵や「なぜそうなるのか」にもふれながら、自分たちの手で進めていきます。</p>
+        </div>
+      </div>
+      <div class="pw" style="--c:#4d6f8c;--bg:#e2e9ef">
+        <div class="pw-top">
+          <span class="pw-badge">空高く舞う</span>
+          <h3>ソアー</h3>
+          <div class="en">SOAR</div>
+          <div class="age">小学5・6年生</div>
+        </div>
+        <div class="pw-body">
+          <p class="pw-catch">みんなで、ひとつのことに取り組む。</p>
+          <p>グループで役割を分けて、ひとつの課題にみんなで取り組みます。準備や段取りも、自分たちで進めていくクラスです。</p>
+        </div>
+      </div>
+    </div>
+    <div class="power-list">
+      <ul>
+        <li>4つのクラスは同じ日に活動します。学年の離れた兄弟姉妹も、そろって参加できます。</li>
+        <li>参加費はこれまでと変わりません。</li>
+        <li>今通っているお子さまは、4月から学年に合ったクラスに進みます。</li>
+      </ul>
+    </div>
+    <p class="power-now">※ 2027年3月までは、下の2つのグループで活動しています。</p>
   </div>
 </section>
 
