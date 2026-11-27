@@ -459,6 +459,33 @@ section{padding:84px 0;}
 .same-day{margin-top:22px;background:#fff;border:1px solid var(--paper-3);border-radius:14px;padding:18px 22px;font-size:.9rem;color:var(--ink-soft);text-align:center;}
 .same-day b{color:var(--forest);}
 
+/* ---------- trial ---------- */
+.trial{background:#fff;}
+.trial-days{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:860px;margin:0 auto;}
+.tday{background:var(--paper);border:1px solid var(--paper-3);border-radius:var(--radius);padding:24px 26px;}
+.tday h3{margin:0;font-size:1.25rem;font-weight:900;}
+.tday .wd{font-size:.82rem;font-weight:700;color:var(--ink-soft);}
+.tday ul{list-style:none;margin:14px 0 0;padding:0;display:flex;gap:10px;flex-wrap:wrap;}
+.tday li{background:#fff;border:2px solid var(--forest);color:var(--forest);font-weight:900;font-size:1.1rem;border-radius:12px;padding:8px 16px;}
+.tday li small{font-size:.74rem;font-weight:700;margin-left:2px;}
+.trial-what{max-width:860px;margin:16px auto 0;text-align:center;font-size:.92rem;color:var(--ink-soft);}
+.trial-facts{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;max-width:980px;margin:30px auto 0;}
+.tfact{background:var(--paper);border-radius:14px;padding:18px 16px;text-align:center;}
+.tfact .tk{font-size:.74rem;font-weight:700;letter-spacing:.1em;color:#8a6414;}
+.tfact .tv{font-size:1.15rem;font-weight:900;margin-top:4px;line-height:1.5;}
+.tfact .tn{font-size:.78rem;color:var(--ink-soft);margin-top:4px;line-height:1.6;}
+.trial-first{max-width:860px;margin:26px auto 0;background:var(--paper-2);border:1px dashed var(--paper-3);border-radius:var(--radius);padding:22px 26px;}
+.trial-first b{color:var(--forest);}
+.trial-first p{margin:0;font-size:.95rem;color:var(--ink-soft);}
+.trial-steps{list-style:none;counter-reset:ts;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;max-width:980px;margin:30px auto 0;padding:0;}
+.trial-steps li{counter-increment:ts;background:#fff;border:1px solid var(--paper-3);border-radius:14px;padding:18px 16px;font-size:.9rem;color:var(--ink-soft);}
+.trial-steps li::before{content:counter(ts);display:flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--forest);color:#fff;font-weight:900;margin-bottom:8px;}
+.trial-steps b{display:block;color:var(--ink);font-size:1rem;}
+.trial-cta{text-align:center;margin-top:32px;}
+.trial-note{text-align:center;font-size:.82rem;color:var(--ink-soft);margin:14px 0 0;}
+@media(max-width:900px){.trial-facts,.trial-steps{grid-template-columns:1fr 1fr;}}
+@media(max-width:600px){.trial-days{grid-template-columns:1fr;}}
+
 /* ---------- 2027 power up ---------- */
 .power{background:var(--paper-2);border-bottom:1px solid var(--paper-3);}
 .power-now a{color:var(--forest);font-weight:700;}
@@ -713,6 +740,7 @@ footer a:hover{text-decoration:underline;}
       <a href="#teachers">先生の紹介</a>
       <a href="#program">プログラム</a>
       <a href="#info">料金・開催日</a>
+      <a href="#trial">体験</a>
       <a href="#faq">よくある質問</a>
     </nav>
     <a class="btn btn-ghost" href="https://taikikurono-art.github.io/ksca-members/" target="_blank" rel="noopener">会員の方はこちら</a>
@@ -1371,6 +1399,49 @@ footer a:hover{text-decoration:underline;}
         ※ 活動日の2週間前に、活動の詳細とクレジット決済リンクを公式LINEでご案内します。銀行振込をご希望の場合は個別にご案内しますので、3日前までにお手続きください。<br>
         ※ 体験参加も、通常と同じ参加費をいただいています。
       </p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TRIAL ===== -->
+<section id="trial" class="trial">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-en">TRIAL</span>
+      <h2>体験のごあんない</h2>
+      <p>2027年4月からの新年度に向けて、1月と2月に体験を受け付けています。まずは一日、いっしょに過ごしてみませんか。</p>
+    </div>
+    <div class="trial-days">
+      <div class="tday">
+        <h3>金山クラス</h3>
+        <div class="wd">日曜日</div>
+        <ul><li>1<small>月</small>17<small>日</small></li><li>2<small>月</small>14<small>日</small></li></ul>
+      </div>
+      <div class="tday">
+        <h3>大曽根クラス</h3>
+        <div class="wd">土曜日</div>
+        <ul><li>1<small>月</small>23<small>日</small></li><li>2<small>月</small>20<small>日</small></li></ul>
+      </div>
+    </div>
+    <p class="trial-what">1月はテントを張ったり、みんなでごはんを作ったり。2月は全員でゲーム大会の予定です。</p>
+    <div class="trial-facts">
+      <div class="tfact"><div class="tk">対象</div><div class="tv">年中〜小学6年生</div></div>
+      <div class="tfact"><div class="tk">体験できる人数</div><div class="tv">月2名まで</div><div class="tn">先着順です</div></div>
+      <div class="tfact"><div class="tk">参加費</div><div class="tv">6,500円</div><div class="tn">電車賃は別に、お子さまのICカードでお支払いください</div></div>
+      <div class="tfact"><div class="tk">キャンセル料</div><div class="tv">いただきません</div><div class="tn">体調がすぐれないときは、無理せずお休みください</div></div>
+    </div>
+    <div class="trial-first">
+      <p><b>はじめてのお子さまへ。</b>緊張していても大丈夫です。先生たちがそばでサポートします。保護者の方は、あたたかい笑顔で送り出してあげてください。活動中の写真は、あとで公式LINEでお送りします。</p>
+    </div>
+    <ol class="trial-steps">
+      <li><b>公式LINEで申し込む</b>お子さまの学年と、ご希望の日をお知らせください。</li>
+      <li><b>ご案内が届く</b>集合場所や時間、持ち物をお返事します。</li>
+      <li><b>体験当日</b>駅に集合して、電車でフィールドへ出かけます。</li>
+      <li><b>入会のご案内</b>2027年4月からの<a href="#power2027" style="color:var(--forest);font-weight:700;">4つのクラス</a>をご案内します。</li>
+    </ol>
+    <div class="trial-cta">
+      <a class="btn btn-line btn-lg" href="https://lin.ee/s6IoexC" target="_blank" rel="noopener">公式LINEで体験を申し込む</a>
+      <p class="trial-note">※ 12月と3月は、体験を受け付けていません。4月からの体験は、あらためてご案内します。</p>
     </div>
   </div>
 </section>
